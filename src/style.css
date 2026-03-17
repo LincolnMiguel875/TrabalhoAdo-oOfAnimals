@@ -1,0 +1,58 @@
+
+body{
+font-family: Arial;
+background:#f2f2f2;
+margin:0;
+}
+
+.container{
+max-width:900px;
+margin:auto;
+padding:20px;
+}
+
+.profile{
+display:flex;
+align-items:center;
+gap:15px;
+margin-bottom:20px;
+}
+
+.profile img{
+width:60px;
+border-radius:50%;
+}
+
+.filters{
+margin-bottom:20px;
+}
+
+button{
+margin-right:10px;
+padding:10px 15px;
+border:none;
+background:#ddd;
+border-radius:8px;
+cursor:pointer;
+}
+
+.grid{
+display:grid;
+grid-template-columns:repeat(2,1fr);
+gap:15px;
+}
+
+.card{
+background:white;
+padding:15px;
+border-radius:12px;
+text-align:center;
+box-shadow:0 4px 10px rgba(0,0,0,0.1);
+}
+
+.card img{
+width:100px;
+height:100px;
+object-fit:cover;
+border-radius:10px;
+}
